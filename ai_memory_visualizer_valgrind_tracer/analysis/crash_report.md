@@ -68,3 +68,15 @@ The original source code was not modified.
 ## 7. Conclusion
 
 The program attempts to write to nums[0] even though nums is NULL. This invalid memory access causes the observed segmentation fault.
+
+### AI Usage and Limitations
+
+AI was used to review the source code, suggest possible causes
+of the crash, and explain the memory behavior.
+
+Its suggestions were treated as hypotheses rather than confirmed facts.
+The source code was inspected to verify the actual execution path.
+
+The analysis confirmed that malloc() was never called because
+n was zero. This demonstrates why AI-generated explanations
+must be checked against the code and observed execution.
