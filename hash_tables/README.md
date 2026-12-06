@@ -12,6 +12,7 @@ This directory contains C projects about hash tables.
 | `2-key_index.c` | Function that gives the index of a key |
 | `3-hash_table_set.c` | Function that adds or updates an element in a hash table |
 | `4-hash_table_get.c` | Function that retrieves a value associated with a key |
+| `5-hash_table_print.c` | Function that prints a hash table |
 
 ## Compilation
 
