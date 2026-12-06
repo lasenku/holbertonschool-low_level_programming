@@ -8,6 +8,7 @@ This directory contains C projects about hash tables.
 |------|-------------|
 | `hash_tables.h` | Header file with the data structures and function prototypes |
 | `0-hash_table_create.c` | Function that creates a hash table |
+| `1-djb2.c` | Hash function implementing the djb2 algorithm |
 
 ## Compilation
 
