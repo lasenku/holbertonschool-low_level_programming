@@ -10,6 +10,7 @@ This directory contains C projects about hash tables.
 | `0-hash_table_create.c` | Function that creates a hash table |
 | `1-djb2.c` | Hash function implementing the djb2 algorithm |
 | `2-key_index.c` | Function that gives the index of a key |
+| `3-hash_table_set.c` | Function that adds or updates an element in a hash table |
 
 ## Compilation
 
