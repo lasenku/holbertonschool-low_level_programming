@@ -15,6 +15,7 @@ This directory contains C projects about doubly linked lists.
 | `5-get_dnodeint.c` | Function that returns the nth node of a `dlistint_t` list |
 | `6-sum_dlistint.c` | Function that returns the sum of all the data of a `dlistint_t` list |
 | `7-insert_dnodeint.c` | Function that inserts a new node at a given position |
+| `8-delete_dnodeint.c` | Function that deletes the node at a given index |
 
 ## Compilation
 
